@@ -1,0 +1,22 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-students",
+      "description": "Diverse group of college students studying together in a modern campus environment",
+      "imageUrl": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjb2xsZWdlJTIwc3R1ZGVudHN8ZW58MHx8fHwxNzcwNTY3MTcxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "college students"
+    },
+    {
+      "id": "resource-library",
+      "description": "A well-organized digital library of books and resources",
+      "imageUrl": "https://images.unsplash.com/photo-1600498694096-ee239a7f0494?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHxkaWdpdGFsJTIwbGlicmFyeXxlbnwwfHx8fDE3NzA1NjcxNzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "digital library"
+    },
+    {
+      "id": "roadmap-visualization",
+      "description": "Abstract visualization of a career path or roadmap",
+      "imageUrl": "https://images.unsplash.com/photo-1680111046487-721dbb58957e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8Y2FyZWVyJTIwcm9hZG1hcHxlbnwwfHx8fDE3NzA1NjcxNzF8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "career roadmap"
+    }
+  ]
+}

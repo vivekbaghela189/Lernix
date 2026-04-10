@@ -1,0 +1,23 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "hero-students",
+      "description": "Diverse group of college students studying together",
+      "imageUrl": "https://picsum.photos/seed/campus1/1200/600",
+      "imageHint": "college students"
+    },
+    {
+      "id": "resource-library",
+      "description": "A well-organized digital library of books and resources",
+      "imageUrl": "https://picsum.photos/seed/library1/600/400",
+      "imageHint": "digital library"
+    },
+    {
+      "id": "roadmap-visualization",
+      "description": "Abstract visualization of a career path or roadmap",
+      "imageUrl": "https://picsum.photos/seed/roadmap1/600/400",
+      "imageHint": "career roadmap"
+    }
+  ]
+}
